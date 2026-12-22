@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build outputs
+dist/
+server/dist/
+client/dist/
+
+# Local user data, database, screenshots, backups, and logs
+data/
+storage/
+backups/
+logs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

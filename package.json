@@ -1,0 +1,16 @@
+{
+  "name": "tradevault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRADEVAULT - Local Personal Trading Journal & Analytics Platform",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build:client": "npm run build --prefix client",
+    "build:server": "npm run build --prefix server",
+    "build": "npm run build:client && npm run build:server",
+    "start": "node server/dist/index.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server"
+  }
+}
